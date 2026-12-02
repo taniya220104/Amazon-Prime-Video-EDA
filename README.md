@@ -1,6 +1,6 @@
 
 # 🎬 Amazon Prime Video – Exploratory Data Analysis (EDA)
-![Amazon Prime Video EDA Banner](./amazon-prime-banner.png)
+![Amazon Prime Video EDA Banner](./amazon-prime-banner.png.webp)
 **Turning streaming content data into meaningful insights using Python.**
 
 ## 📌 Project Overview
