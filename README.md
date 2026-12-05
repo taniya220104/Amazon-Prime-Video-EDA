@@ -170,7 +170,7 @@ Through this project, I strengthened my understanding of:
 
 ## 👩‍💻 About Me
 
-Hi! I'm **Taniya Kishor Tiwari**, a B.Sc. Physics graduate and aspiring Data Analyst.
+Hi! I'm **Taniya Kishor Tiwari**,  aspiring Data Analyst.
 
 I'm passionate about working with data, discovering patterns and transforming raw information into meaningful insights.
 
